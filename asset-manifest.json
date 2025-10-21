@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Enduro-Fly/react-hook-from.git/static/css/main.0d0bf4c0.css",
+    "main.js": "/Enduro-Fly/react-hook-from.git/static/js/main.384e93c4.js",
+    "static/js/453.5e4a00b4.chunk.js": "/Enduro-Fly/react-hook-from.git/static/js/453.5e4a00b4.chunk.js",
+    "index.html": "/Enduro-Fly/react-hook-from.git/index.html",
+    "main.0d0bf4c0.css.map": "/Enduro-Fly/react-hook-from.git/static/css/main.0d0bf4c0.css.map",
+    "main.384e93c4.js.map": "/Enduro-Fly/react-hook-from.git/static/js/main.384e93c4.js.map",
+    "453.5e4a00b4.chunk.js.map": "/Enduro-Fly/react-hook-from.git/static/js/453.5e4a00b4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0d0bf4c0.css",
+    "static/js/main.384e93c4.js"
+  ]
+}
